@@ -1,0 +1,315 @@
+#===FILEINFO:VERSION_CREATED:22.1.3 LAST_VERSION_MODIFIED:22.1.3===
+# 
+# ANSA Version
+#
+    ANSA_Version = 22.1.3
+# 
+# Mesh parameters
+#
+    mesh_parameters_name      = Mesh_Parameters_Crash_v2015_June
+    mesh_parameters_delimiter = ||
+# 
+# Shell Mesh
+#
+# 
+# General Mesh
+#
+    mesh_type                                  = general
+    element_type                               = quad
+    element_order                              = first
+    existing_mesh_treatment                    = erase
+    target_element_length                      = 5.
+    general_min_target_len                     = 0.
+    structural_self_proximity                  = false
+    structural_max_angle_between_normals       = 40.
+    structural_length_to_gap_refinement_factor = 2.
+    structural_min_proximity_length            = 5.
+# 
+# CFD
+# 
+    cfd_interior_growth_rate                = 1.2
+    cfd_distortion_angle                    = 20.
+    cfd_min_length                          = 2.
+    cfd_max_length                          = 200.
+    cfd_auto_length_calculation             = false
+    cfd_enhanced_curvature_sampling_flag    = false
+    cfd_pid_proximity                       = false
+    cfd_proximity_based_on                  = whole_model
+    cfd_self_proximity                      = false
+    cfd_max_angle_between_normals           = 40.
+    cfd_length_to_gap_refinement_factor     = 0.3
+    cfd_min_proximity_length                = 1.
+    cfd_convex_curvature_treatment          = false
+    cfd_reduce_max_length                   = true
+    cfd_reduce_local_length                 = false
+    cfd_reduce_max_length_accounts_sizeents = false
+    cfd_orientation_based_refinement        = false
+    cfd_reduction_factor                    = 0.5
+    cfd_max_radius_of_curvature             = 1000.
+    cfd_orientation_vector_dx               = 0.
+    cfd_orientation_vector_dy               = 0.
+    cfd_orientation_vector_dz               = -1.
+    cfd_max_angle_deviation                 = 60.
+# 
+# STL
+# 
+    stl_distortion_distance     = 0.2
+    stl_max_length              = 0.
+    stl_min_length              = 0.2
+    stl_distortion_angle_value  = 20.
+    stl_distortion_angle_flag   = false
+# 
+# Feature options
+# 
+    bm_features_handling   = Recognize features
+    orientation_handling   = use_existing
+    orientation_definition = grey outside volume
+# 
+# Freeze
+# 
+    freeze_single_bounds = false
+    freeze_triple_bounds = false
+    freeze_perimeters    = false
+    freeze_line_elements = false
+    freeze_named_grids   = true
+    freeze_holes         = false
+# 
+# Remove triangles from
+# 
+    remove_triangle_from_spots     = true
+    remove_triangle_from_int_perim = true
+    remove_triangle_from_ext_perim = true
+# 
+# Zones options
+# 
+    attach_zones_on_perimeters              = 0.667*Lmin
+    create_perims_on_zones                  = false
+    create_ortho_trias_on_zones             = false
+    create_zones_only_on_flat_areas         = false
+    create_corner_quads_at_zones            = true
+# 
+# Flanges 3D options
+# 
+    flanges_3d_refine_perimeters = true
+# 
+# Fillets options
+# 
+    create_mapped_mesh_in_fillets   = true
+# 
+# Holes 3D options
+# 
+    create_ortho_trias_on_holes_3d = true
+# 
+# Perimeters
+#
+    remove_perimeters_with_distance                       = 0.667*Lmin
+    collapse_fe_junctions_with_distance                   = 0.
+    flat_perimeters_defeaturing_level                     = fine
+    maintain_sharp_edge_ribs                              = false
+    maintain_set_or_include_bounds                        = true
+    set_perimeters_treatment                              = forbid_join
+    dont_release_already_joined_perims                    = false
+    create_perims_on_symmetry_plane                       = false
+    cut_mesh_on_symmetry_plane                            = false
+    freeze_segments_in_symmetry                           = true
+    recognize_property_bounds_as_perimeters               = true
+    recognize_part_bounds_as_perimeters                   = true
+    recognize_feature_line_bounds_as_perimeters           = true
+    recognize_feature_line_bounds_option                  = Angle
+    recognize_feature_line_bounds_angle                   = 20.
+    recognize_feature_line_bounds_corner_angle            = 40.
+    user_defined_feature_lines                            = true
+    recognize_feature_line_auto_close                     = true
+    treat_perimeters                                      = true
+    rule_perimeter                                        = default = false || active = true || name = none || sides = none || angle = none || pid = true || part = - || sets_names = none || treatment = 1
+    rule_perimeter                                        = default = false || active = true || name = none || sides = none || angle = none || pid = - || part = true || sets_names = none || treatment = 2
+    rule_perimeter                                        = default = true || active = false || name = none || sides = none || angle = none || pid = - || part = - || sets_names = none || treatment = 3
+    treatment_perimeter                                   = 1 || name = none || join = true || join_option = forbid || spacing = false || spacing_option = auto || number_or_length = none || zones = false || zones_type = off || specific_zones = none || radial_offset = false || blended = false || smooth_zones = full || proximity_distance_factor = 0. || proximity_distance_option = * last height || cut_faces_on_zones = false || first_height_option = Absolute first height || first_height_value = 0.1 || growth_factor = 1.2 || zones_number = 5 || max_aspect = 0.4 || separate_angle = 90. || connect_angle = 60. || elements_type = quad
+    treatment_perimeter                                   = 2 || name = none || join = true || join_option = forbid || spacing = false || spacing_option = auto || number_or_length = none || zones = false || zones_type = off || specific_zones = none || radial_offset = false || blended = false || smooth_zones = full || proximity_distance_factor = 0. || proximity_distance_option = * last height || cut_faces_on_zones = false || first_height_option = Absolute first height || first_height_value = 0.1 || growth_factor = 1.2 || zones_number = 5 || max_aspect = 0.4 || separate_angle = 90. || connect_angle = 60. || elements_type = quad
+    treatment_perimeter                                   = 3 || name = none || join = false || join_option = off || spacing = true || spacing_option = auto || number_or_length = none || zones = false || zones_type = specific || specific_zones = none || radial_offset = false || blended = false || smooth_zones = full || proximity_distance_factor = 0. || proximity_distance_option = * last height || cut_faces_on_zones = false || first_height_option = Absolute first height || first_height_value = 0.1 || growth_factor = 1.2 || zones_number = 5 || max_aspect = 0.4 || separate_angle = 90. || connect_angle = 60. || elements_type = quad
+# 
+# Fillets
+# 
+    recognize_fillets                   = true
+    recognize_fillets_max_radius        = 30.
+    recognize_fillets_min_angle         = 20.
+    treat_fillets                       = true
+    rule_fillet                         = default = true || active = true || name = none || convexity = none || radius = none || width = none || angle = none || treatment = 6
+    treatment_fillet                    = 6 || name = none || defeaturing = false || defeaturing_option = split || forbid_join_perimeters_created_from_split = false || join_upper_lower_perimeters_during_split = true || length = false || length_value = none || rows = true || rows_option = auto || custom_distortion = false || distortion_distance = 20% || distortion_angle = 0. || even_rows = false || rows_number = 0
+# 
+# Chamfers
+# 
+    recognize_chamfers           = false
+    recognize_chamfers_min_angle = 20.
+    recognize_chamfers_max_angle = 70.
+    recognize_chamfers_max_width = 1.
+    treat_chamfers               = false
+    rule_chamfer                 = default = true || active = true || name = none || width = none || angle = none || treatment = 7
+    treatment_chamfer            = 7 || name = none || defeaturing = true || defeaturing_option = off
+# 
+# Flanges 2D
+#
+    recognize_flanges_2d                      = false
+    recognize_flanges_2d_proximity            = false
+    recognize_flanges_2d_proximity_option     = factor
+    recognize_flanges_2d_proximity_factor     = 1.2
+    recognize_flanges_2d_proximity_distance   = 2.5
+    recognize_flanges_2d_proximity_angle      = 10.
+    recognize_flanges_2d_min_width            = 0.
+    recognize_flanges_2d_max_width            = 30.
+    recognize_flanges_2d_connections          = false
+    recognize_flanges_2d_connections_option   = Specified distance
+    recognize_flanges_2d_connections_distance = 2.5
+    treat_flanges_2d                          = false
+    rule_flange_2d                            = default = true || active = true || name = none || width = none || proximity = none || connections = - || treatment = 8
+    treatment_flange_2d                       = 8 || name = none || length = false || length_value = none || rows = true || rows_option = off || rows_number = none
+# 
+# Flanges 3D
+# 
+    recognize_flanges_3d                    = false
+    recognize_flanges_3d_proximity          = false
+    recognize_flanges_3d_proximity_distance = 0.5
+    recognize_flanges_3d_proximity_angle    = 5.
+    treat_flanges_3d                        = false
+    rule_flange_3d                          = default = true || active = true || name = none || area = none || proximity = none || treatment = 13
+    treatment_flange_3d                     = 13 || name = none || length = true || length_value = 0.5*L
+# 
+# Holes 2D
+#
+    recognize_holes_2d                     = true
+    washers_recognition_strictness_level   = Strict
+    recognize_holes_2d_external_perimeters = false
+    recognize_holes_2d_filled              = false
+    recognize_holes_2d_proximity           = false
+    recognize_holes_2d_proximity_distance  = 10.
+    recognize_holes_2d_proximity_angle     = 10.
+    recognize_holes_2d_connections         = true
+    recognize_holes_2d_connections_option  = bolt
+    treat_holes_2d                         = true
+    rule_hole_2d                           = default = false || active = true || name = none || shape = none || diam_or_size = 0.-6. || size_2 = none || ratio = none || eq_diameter = none || proximity = - || connection = - || treatment = 4
+    rule_hole_2d                           = default = true || active = true || name = none || shape = none || diam_or_size = none || size_2 = none || ratio = none || eq_diameter = none || proximity = - || connection = - || treatment = 5
+    treatment_hole_2d                      = 4 || name = none || defeaturing = true || defeaturing_option = fill || nodes_number = false || number_value = auto || treat_as_round = false || zones = false || zones_option = off || specific_zones = none || target_diam_or_size = false || target_diam_or_size_value = none
+    treatment_hole_2d                      = 5 || name = none || defeaturing = false || defeaturing_option = off || nodes_number = true || number_value = auto || treat_as_round = false || zones = false || zones_option = off || specific_zones = none || target_diam_or_size = false || target_diam_or_size_value = none
+# 
+# Holes 3D
+# 
+    recognize_holes_3d                    = true
+    recognize_holes_3d_connections        = false
+    recognize_holes_3d_connections_option = bolt
+    treat_holes_3d                        = true
+    rule_hole_3d                          = default = false || active = true || name = none || diameter = 0.-6. || height = none || straight = - || blind = - || connection = - || treatment = 11
+    rule_hole_3d                          = default = true || active = true || name = none || diameter = none || height = none || straight = - || blind = - || connection = - || treatment = 12
+    treatment_hole_3d                     = 11 || defeaturing = true || defeaturing_option = fill || nodes_number = false || number_value = auto || zones = false || zones_option = off || specific_zones = none
+    treatment_hole_3d                     = 12 || defeaturing = false || defeaturing_option = off || nodes_number = true || number_value = auto || zones = false || zones_option = off || specific_zones = none
+# 
+# Logos
+#
+    recognize_logos        = false
+    recognize_logos_height = 3.
+    recognize_logos_size   = 0.
+    treat_logos            = false
+    rule_logo              = default = true || active = true || name = none || height = none || size = none || treatment = 10
+    treatment_logo         = 10 || name = none || defeaturing = true || defeaturing_option = remove
+# 
+# Stamps
+#
+    recognize_stamps               = false
+    recognize_stamps_height        = 0.
+    recognize_stamps_size          = 0.
+    treat_stamps                   = false
+    stamps_apply_dm_representation = off
+    rule_stamp                     = default = true || active = true || name = none || height = none || size = none || top = none || treatment = 9
+    treatment_stamp                = 9 || name = none || defeaturing = true || defeaturing_option = remove || top_fillet = split || bottom_fillet = split || rows = false || rows_option = auto || custom_distortion = false || distortion_distance = 20% || distortion_angle = 0. || even_rows = false || rows_number = 0
+# 
+# Ribs
+#
+    recognize_ribs_2d = false
+# 
+# Special Perimeters
+#
+    recognize_special_perimeters           = false
+    special_perimeters_fe_break_angle      = 60.
+    special_perimeters_geom_break_angle    = 10.
+    recognize_sharp_perimeters             = false
+    recognize_leading_perimeters           = false
+    recognize_leading_perimeters_min_angle = 140.
+    recognize_leading_perimeters_max_width = 500.
+    recognize_free_perimeters              = false
+    treat_special_perimeters               = false
+    rule_special_perimeter                 = default = true || active = true || name = none || type = none || convexity = none || angle = none || length = none || treatment = 14
+    treatment_special_perimeter            = 14 || name = none || join = false || join_option = off || distribution = true || spacing_option = auto || number_or_length = none || zones = false || zones_type = off || cut_faces_on_zones = false || first_height_option = Absolute first height || first_height_value = 0.1 || growth_factor = 1.2 || zones_number = 5 || max_aspect = 0.4 || separate_angle = 90. || connect_angle = 60. || elements_type = quad || zones_number = 5 || separate_angle = 90. || connect_angle = 60.
+# 
+# Trailing
+#
+    recognize_trailing           = false
+    recognize_trailing_min_angle = 60.
+    recognize_trailing_min_width = 1.
+    recognize_trailing_max_width = 5.
+    treat_trailing               = false
+    rule_trailing                = default = true || active = true || name = none || angle = none || width = none || treatment = 15
+    treatment_trailing           = 15 || name = none || rows = true || rows_option = off || rows_number = 1 || min_aspect_ratio = 1. || mesh_type = tria || zones = false || zones_type = gradual || growth_factor = 1.2 || zones_number = 5 || max_aspect = 0.4 || separate_angle = 90. || connect_angle = 60. || cut_faces_on_zones = false || zones_number = 5 || separate_angle = 90. || connect_angle = 60.
+# 
+# Fasteners
+#
+    recognize_fasteners                        = false
+    recognize_fasteners_search_for_embedded    = false
+    recognize_fasteners_search_for_clips       = false
+    recognize_fasteners_in_parts_with_existing = false
+    treat_fasteners                            = false
+    fasteners_apply_dm_representation          = off
+# 
+# Fix Quality
+#
+    fix_elements_general_flag                           = true
+    split_remain_viol_quads_flag                        = false
+    fix_minimum_length_in_fillets                       = true
+    fix_minimum_length_in_flanges_2d                    = true
+    create_perfect_hole_2d_zone                         = false
+    zones_around_violating                              = 3
+    maximum_distance_from_surface                       = 0.1
+    maximum_distortion_at_double_perimeters             = 0.5
+    maximum_distance_from_single_perimeters             = 0.5
+    maximum_distance_from_double_perimeters             = 0.5*L
+    maximum_distance_from_triple_perimeters             = 0.
+    maximum_distance_from_perimeter_for_2nd_order_nodes = 0.5*L
+    maximum_distance_from_surface_for_2nd_order_nodes   = 0.1*L
+# 
+# Volume Mesh
+#
+# 
+# Volume Fix Quality
+# 
+    fix_solid_elements_general_flag       = false
+    freeze_non_visible_shells             = false
+    unconstrained_2nd_order_nodes         = false
+    fix_solid_freeze_line_elements        = true
+    number_of_affected_solid_zones        = 3
+    fix_volume_external_bounds            = constrained
+    maximum_distance_from_external_bounds = 0.1*local
+    fix_volume_pid_bounds                 = unconstrained
+    maximum_distance_from_pid_bounds      = 0.1*local
+# 
+# CONS Resolution
+# 
+    perimeter_length                   = 5.
+    distortion-distance                = 1.2
+    distortion-angle                   = 50.
+# 
+# Unstructured Volume Mesh Options
+# 
+    create_volume_mesh            = false
+    tetras_algorithm              = Structural
+    tetras_criterion_type         = NASTRAN_Aspect_Ratio
+    tetras_criterion_value        = 4.
+    tetras_max_growth_rate        = 1.2
+    tetras_max_elem_length        = 0.
+    hexa_coordinate_system        = 0
+    hexa_buffer_zones             = 3
+    create_pyramids               = true
+    force2rows                    = false
+    frozen_entities_set_id        = 0
+    trans_pnt_offs                = true
+    do_not_violate_max_len        = false
+    light_volume_representation   = false
+    auto_define_coord_system      = false
+    decompose_domain              = false
